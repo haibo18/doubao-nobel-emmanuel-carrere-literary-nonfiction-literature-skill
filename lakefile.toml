@@ -1,0 +1,5 @@
+name = "doubao-nobel-emmanuel-carrere-literary-nonfiction-literature-skill"
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
